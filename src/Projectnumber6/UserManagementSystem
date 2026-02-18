@@ -1,0 +1,80 @@
+«Система управления пользователями (User Management System)»
+
+
+User
+int id;
+String name;
+int age;
+String role;
+
+
+extends AdminUser   + [удалять пользователей,  видеть всех]
+extends StudentUser + [ видеть себя]
+extends GuestUser + [только просмотра списка]
+
+наследование + полиморфизм
+for example :
+void getPermissons()
+
+
+Что обязательно должно быть в проекте
+✔ интерфейсы
+✔ абстрактный класс
+✔ enum
+✔ equals/hashCode
+✔ Comparable / Comparator
+✔ кастомные исключения
+✔ соблюдение SRP
+✔ разделение UI и логики
+
+
+Interface:
+-UserStorage
+1.добавить пользователя
+
+2.удалить пользователя
+
+3.найти по id
+
+4.получить всех пользователей
+
+
+
+
+-UserService
+1.регистрация пользователя
+
+2.удаление
+
+3.поиск
+
+4.сортировка
+
+5.проверки прав
+
+
+
+-Exception
+
+  UserNotFoundException — пользователь не найден
+
+  AccessDeniedException — нет прав доступа
+
+  DuplicateUserException — пользователь с таким id уже существует
+
+  InvalidUserDataException — неверные данные
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
